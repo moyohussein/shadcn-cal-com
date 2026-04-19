@@ -1,0 +1,10 @@
+name = "shadcn-cal-com"
+compatibility_date = "2024-04-18"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzNir1W2x8uFXP2rRJq7bbI2R8qRWVM0nkHMt5eYJXz7DVi4iUO0I9tQCHPcv1dBEg2/exec"
+
+[pages_build_config]
+build_command = "bun run build && bunx @cloudflare/next-on-pages"
+destination_dir = ".vercel/output/static"
